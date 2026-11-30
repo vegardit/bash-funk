@@ -50,7 +50,6 @@ jobs:
         - { os: macos-26-intel, experimental: false }
         - { os: macos-15, experimental: false }  # ARM
         - { os: macos-15-intel, experimental: false }
-        - { os: macos-14, experimental: false }  # ARM
 
     steps:
     - name: Harden the runner (Audit all outbound calls)
